@@ -1,4 +1,4 @@
 # Home
-## Home: Student
-## Home: Teacher
-## Home: Administrator
+Home: Student
+Home: Teacher
+Home: Administrator
