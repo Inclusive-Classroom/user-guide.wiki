@@ -1,4 +1,7 @@
-# Home
-Home: Student
-Home: Teacher
-Home: Administrator
+<details>
+<summary> #Home </summary>
+<br>
+## Student
+## Teacher
+## Administrator
+</details>
