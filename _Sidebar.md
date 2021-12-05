@@ -1,5 +1,5 @@
 <details>
-<summary> #Home </summary>
+<summary> ## Home </summary>
 <br>
 ## Student
 ## Teacher
