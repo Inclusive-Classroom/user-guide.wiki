@@ -72,7 +72,7 @@ To navigate to the Administrator Dashboard, simply select the Return to Administ
 ![Back to Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917513800134037584/unknown.png)
 
 To view a list of all courses the selected student is enrolled in and their overall grades, click the student's name to navigate to the Student View. 
-![Student View Navigation] (https://cdn.discordapp.com/attachments/831213332299907072/917514549740064798/unknown.png)
+![Student View Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917514549740064798/unknown.png)
 
 The Student View will display the select student's name, student ID, and the list of enrolled courses and the corresponding overall grade. 
 ![Student View](https://cdn.discordapp.com/attachments/831213332299907072/917515711507734598/unknown.png)
