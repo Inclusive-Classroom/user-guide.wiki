@@ -13,7 +13,7 @@ From the dashboard an Inclusive Classroom Administrator can access all other vie
 
 ## - [Class Creation View](Class-Creation-View)
 An Inclusive Classroom Administrator is able to create new classes, assign a teacher to the new class as well as a group of students.
-To begin creating a new class, select the Class Creation View from the Administrator Dashboard.
+Start creating a new class by selecting the Class Creation View on the Admin Dashboard.
 
 ![Select Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917471573580083290/unknown.png) 
 
