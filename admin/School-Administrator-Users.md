@@ -1,3 +1,4 @@
+**Authors:** Aubrie Davie, Sergiy Yermak
 # Welcome administrators!
 From the dashboard an Inclusive Classroom Administrator can access all other views by clicking on the view's name. Views available to the administrator are:
  - Class Creation View
