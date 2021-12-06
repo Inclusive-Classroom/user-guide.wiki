@@ -6,7 +6,7 @@ From the dashboard an Inclusive Classroom Administrator can access all other vie
  - Teacher Index View
  - Student Index View
 
-![Admin Dashboard Image](https://cdn.discordapp.com/attachments/831213332299907072/917130020370137088/AdminDashboard.PNG)
+![Admin Dashboard Image](https://cdn.discordapp.com/attachments/831213332299907072/917471363235713034/unknown.png)
 
 
 
