@@ -41,7 +41,9 @@ First, pick a teacher to be evaluated by clicking the "Pick a teacher" dropdown 
 An Inclusive Classroom Administrator is able to view a list of all teachers employed at their school using the Teacher Index View. Start by selecting Teacher Index View on the Admin Dashboard. 
 ![Teacher Index View](https://cdn.discordapp.com/attachments/831213332299907072/917467404706152478/unknown.png)
 
+Once you have selected the Teacher Index View, you will be redirected to the Teacher Index View. Here you will see a list of all teachers employed at your institution. To view a list of all classes assigned to a teacher, simply click that teacher's name.
 
+![Teacher Selection](https://cdn.discordapp.com/attachments/831213332299907072/917505949894320158/unknown.png)
 
 ## - [Student Index View](Student-Index-View)
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
