@@ -36,6 +36,7 @@ An Inclusive Classroom Administrator is able to view a list of all students enro
 
 ## - [Logout](Logout)
 When you are ready to logout of the Inclusive Classroom application, navigate to the Admin Dashboard and locate the logout button.
+
 ![Logout](https://cdn.discordapp.com/attachments/831213332299907072/917469714979115008/unknown.png)
 
 After clicking the logout out button, you will be redirected to the Inclusive Classroom login screen.
