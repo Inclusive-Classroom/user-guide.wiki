@@ -17,7 +17,7 @@ Start creating a new class by selecting the Class Creation View on the Admin Das
 ![Select Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917471573580083290/unknown.png) 
 
 First, the admin must fill out the class name and class description in the text boxes provided.
-![Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917559342830596116/ClassCreationViewClassNameDescription.png
+![Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917559342830596116/ClassCreationViewClassNameDescription.png)
 
 Next, assign a teacher to a classroom by clicking the "Pick a teacher" dropdown to see a selection of teachers available. Click on a teacher's name to select them.
 ![Class Creation Teacher Dropdown](https://cdn.discordapp.com/attachments/831213332299907072/917457293120008242/unknown.png)
