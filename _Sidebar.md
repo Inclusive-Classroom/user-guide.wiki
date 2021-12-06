@@ -1,7 +1,7 @@
 <details>
 <summary> ## Home </summary>
 <br>
-## - Student
-## - Teacher
-## - Administrator
+- Student
+- Teacher
+- Administrator
 </details>
