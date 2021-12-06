@@ -87,9 +87,10 @@ From this view, you may choose one of the following options:
 
 ## - [Student Index View](Student-Index-View)
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
-![Student Index View](https://cdn.discordapp.com/attachments/831213332299907072/917468452015448114/unknown.png)
+![Student Index View Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917468452015448114/unknown.png)
 
-
+Once you have selected the Student Index View, you will be redirected a list of all students enrolled in your school. 
+![Student Index View](https://cdn.discordapp.com/attachments/831213332299907072/917519000181817456/unknown.png)
 
 ## - [Logout](Logout)
 When you are ready to logout of the Inclusive Classroom application, navigate to the Admin Dashboard and locate the logout button.
