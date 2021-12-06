@@ -64,6 +64,9 @@ To see a list of all students assigned to a selected class and their overall gra
 Once you click the Class Overview button, you will be redirected to the Class Overview page. This page will display the name of the selected class along with any students enrolled in the class and their overall grade. 
 ![Class Overview](https://cdn.discordapp.com/attachments/831213332299907072/917512226951286794/unknown.png)
 
+To return to the Teacher Index and select another class or instructor, simply click the back button located at the top of the screen.
+![Back to Teacher Index](https://cdn.discordapp.com/attachments/831213332299907072/917513228001632266/unknown.png) 
+
 ## - [Student Index View](Student-Index-View)
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
 ![Student Index View](https://cdn.discordapp.com/attachments/831213332299907072/917468452015448114/unknown.png)
