@@ -15,9 +15,14 @@ An Inclusive Classroom Administrator is able to create new classes, assign a tea
 To begin creating a new class, the admin must fill out the class name and class description in the text boxes provided.
 
 ![Class Creation Image](https://cdn.discordapp.com/attachments/831213332299907072/917457185540296764/unknown.png)
-To assign a teacher to a classroom, the Inclusive Classroom Administrator can click the "Pick a teacher" dropdown to see a selection of teachers available to them.
+Next, assign a teacher to a classroom by clicking the "Pick a teacher" dropdown to see a selection of teachers available.
 
 ![Class Creation Teacher Dropdown](https://cdn.discordapp.com/attachments/831213332299907072/917457293120008242/unknown.png)
+To pick students, click on the circle checkbox next to a student's name to add them to the list.
+Each class needs a start and an end date, so fill out the two text boxes for start and end date with the following format: yyyy-mm-dd
+Finally, to pick a date to meet, enter the day of the week and the time in the following format: DayOfWeek_Time and press enter to add it to the list of dates.
+
+
 
 ## - [Teacher Evaluation View](Teacher-Evaluation-View)
 ## - [Teacher Index View](Teacher-Index-View)
