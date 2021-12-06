@@ -31,3 +31,5 @@ An Inclusive Classroom Administrator is able to view a list of all teachers empl
 
 
 ## - [Student Index View](Student-Index-View)
+An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
+![Student Index View](https://cdn.discordapp.com/attachments/831213332299907072/917468452015448114/unknown.png)
