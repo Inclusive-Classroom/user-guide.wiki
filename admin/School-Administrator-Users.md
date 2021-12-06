@@ -14,15 +14,14 @@ From the dashboard an Inclusive Classroom Administrator can access all other vie
 ## - [Class Creation View](Class-Creation-View)
 An Inclusive Classroom Administrator is able to create new classes, assign a teacher to the new class as well as a group of students.
 Start creating a new class by selecting the Class Creation View on the Admin Dashboard.
-
 ![Select Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917471573580083290/unknown.png) 
 
 First, the admin must fill out the class name and class description in the text boxes provided.
-
 ![Class Creation Image](https://cdn.discordapp.com/attachments/831213332299907072/917457185540296764/unknown.png)
-Next, assign a teacher to a classroom by clicking the "Pick a teacher" dropdown to see a selection of teachers available. Click on a teacher's name to select them.
 
+Next, assign a teacher to a classroom by clicking the "Pick a teacher" dropdown to see a selection of teachers available. Click on a teacher's name to select them.
 ![Class Creation Teacher Dropdown](https://cdn.discordapp.com/attachments/831213332299907072/917457293120008242/unknown.png)
+
 To pick students, click on the circle checkbox next to a student's name to add them to the list.
 Each class needs a start and an end date, so fill out the two text boxes for start and end date with the following format: yyyy-mm-dd
 Finally, to pick a date to meet, enter the day of the week and the time in the following format: DayOfWeek_Time and press enter to add it to the list of dates.
@@ -30,18 +29,24 @@ Finally, to pick a date to meet, enter the day of the week and the time in the f
 
 
 ## - [Teacher Evaluation View](Teacher-Evaluation-View)
+An Inclusive Classroom Administrator is able to evaluate individual teachers assigned to a school. Start by selecting Teacher Evaluation View on the Admin Dashboard.
+
+
+
 ## - [Teacher Index View](Teacher-Index-View)
 An Inclusive Classroom Administrator is able to view a list of all teachers employed at their school using the Teacher Index View. Start by selecting Teacher Index View on the Admin Dashboard. 
 ![Teacher Index View](https://cdn.discordapp.com/attachments/831213332299907072/917467404706152478/unknown.png)
+
 
 
 ## - [Student Index View](Student-Index-View)
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
 ![Student Index View](https://cdn.discordapp.com/attachments/831213332299907072/917468452015448114/unknown.png)
 
+
+
 ## - [Logout](Logout)
 When you are ready to logout of the Inclusive Classroom application, navigate to the Admin Dashboard and locate the logout button.
-
 ![Logout](https://cdn.discordapp.com/attachments/831213332299907072/917469714979115008/unknown.png)
 
 After clicking the logout out button, you will be redirected to the Inclusive Classroom login screen.
