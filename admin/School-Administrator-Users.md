@@ -26,4 +26,8 @@ Finally, to pick a date to meet, enter the day of the week and the time in the f
 
 ## - [Teacher Evaluation View](Teacher-Evaluation-View)
 ## - [Teacher Index View](Teacher-Index-View)
+An Inclusive Classroom Administrator is able to view a list of all teachers employed at their school using the Teacher Index View. Start by selecting Teacher Index View on the Admin Dashboard. 
+![Teacher Index View](https://cdn.discordapp.com/attachments/831213332299907072/917467404706152478/unknown.png)
+
+
 ## - [Student Index View](Student-Index-View)
