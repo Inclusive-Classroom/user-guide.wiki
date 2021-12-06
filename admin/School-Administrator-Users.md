@@ -65,7 +65,25 @@ Once you click the Class Overview button, you will be redirected to the Class Ov
 ![Class Overview](https://cdn.discordapp.com/attachments/831213332299907072/917512226951286794/unknown.png)
 
 To return to the Teacher Index and select another class or instructor, simply click the back button located at the top of the screen.
+
 ![Back to Teacher Index](https://cdn.discordapp.com/attachments/831213332299907072/917513228001632266/unknown.png) 
+
+To navigate to the Administrator Dashboard, simply select the Return to Administrator Dashboard button located at the bottom of your screen. 
+![Back to Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917513800134037584/unknown.png)
+
+To view a list of all courses the selected student is enrolled in and their overall grades, click the student's name to navigate to the Student View. 
+![Student View Navigation] (https://cdn.discordapp.com/attachments/831213332299907072/917514549740064798/unknown.png)
+
+The Student View will display the select student's name, student ID, and the list of enrolled courses and the corresponding overall grade. 
+![Student View](https://cdn.discordapp.com/attachments/831213332299907072/917515711507734598/unknown.png)
+
+From this view, you may choose one of the following options: 
+1. Select a student's class to see a list of their assignments and grades
+![Class Assignments Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917516513630638090/unknown.png)
+2. Return to the Class Overview to select a different student
+![Return Class Overview](https://cdn.discordapp.com/attachments/831213332299907072/917516642785820762/unknown.png)
+3. Return to the Administrator Dashboard. 
+![Return to Admin Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917516743486894170/unknown.png)
 
 ## - [Student Index View](Student-Index-View)
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
