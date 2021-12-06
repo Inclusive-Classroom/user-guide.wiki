@@ -45,6 +45,14 @@ Once you have selected the Teacher Index View, you will be redirected to the Tea
 
 ![Teacher Selection](https://cdn.discordapp.com/attachments/831213332299907072/917505949894320158/unknown.png)
 
+Once you select a teacher's name, a list of all classes assigned to the teacher will appear. 
+![Teacher Index Expansion](https://cdn.discordapp.com/attachments/831213332299907072/917506667040612352/unknown.png)
+
+From here, you can select a class to view the class details. Once you select a class, a pop-up will appear that provides the class ID, class name, class description, class start and end dates, and meeting times. 
+![Class Selection](https://cdn.discordapp.com/attachments/831213332299907072/917508520906199120/unknown.png)
+
+![Class Details](https://cdn.discordapp.com/attachments/831213332299907072/917509287230730260/unknown.png)
+
 ## - [Student Index View](Student-Index-View)
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
 ![Student Index View](https://cdn.discordapp.com/attachments/831213332299907072/917468452015448114/unknown.png)
