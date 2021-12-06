@@ -1,5 +1,5 @@
 # Welcome administrators!
-From the dashboard you can access all other views by clicking on the view's name.
+From the dashboard an Inclusive Classroom Administrator can access all other views by clicking on the view's name. Views available to the administrator are:
  - Class Creation View
  - Teacher Evaluation View
  - Teacher Index View
@@ -7,7 +7,6 @@ From the dashboard you can access all other views by clicking on the view's name
 
 ![Admin Dashboard Image](https://cdn.discordapp.com/attachments/831213332299907072/917130020370137088/AdminDashboard.PNG)
 
-//---------------------------------------------------------------------------------------------
 ## - [Class Creation View](Class-Creation-View)
 An Inclusive Classroom Administrator is able to create new classes, assign a teacher to the new class as well as a group of students.
 
