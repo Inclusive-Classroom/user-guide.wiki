@@ -53,14 +53,16 @@ From here, you can select a class to view the class details. Once you select a c
 
 ![Class Details](https://cdn.discordapp.com/attachments/831213332299907072/917509287230730260/unknown.png)
 
-To see a list of all students assigned to a selected class and their overall grade, click the Class Overview Button.
-
-![Class Overview Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917510817853886555/unknown.png)
-
 If you would like to return to the Administrator Dashboard, you may do so at any time using the back button or the Return to Administrator Dashboard located at the top of the page. 
 ![Return to Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917511634325471322/unknown.png)
 
 ### Class Overview
+To see a list of all students assigned to a selected class and their overall grade, click the Class Overview Button.
+
+![Class Overview Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917510817853886555/unknown.png)
+
+Once you click the Class Overview button, you will be redirected to the Class Overview page. This page will display the name of the selected class along with any students enrolled in the class and their overall grade. 
+![Class Overview](https://cdn.discordapp.com/attachments/831213332299907072/917512226951286794/unknown.png)
 
 ## - [Student Index View](Student-Index-View)
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
