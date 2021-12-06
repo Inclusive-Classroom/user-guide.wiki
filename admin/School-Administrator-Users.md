@@ -78,11 +78,11 @@ The Student View will display the select student's name, student ID, and the lis
 ![Student View](https://cdn.discordapp.com/attachments/831213332299907072/917515711507734598/unknown.png)
 
 From this view, you may choose one of the following options: 
-1. Select a student's class to see a list of their assignments and grades
+1. Select a student's class to see a list of their assignments and grades on the Admin Class Assignments page.
 ![Class Assignments Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917516513630638090/unknown.png)
-2. Return to the Class Overview to select a different student
+2. Return to the Class Overview to select a different student by clicking the back button located at the top of the screen.
 ![Return Class Overview](https://cdn.discordapp.com/attachments/831213332299907072/917516642785820762/unknown.png)
-3. Return to the Administrator Dashboard. 
+3. Return to the Administrator Dashboard by clicking the Return to Administrator Dashboard button located at the bottom of the screen.
 ![Return to Admin Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917516743486894170/unknown.png)
 
 ## - [Student Index View](Student-Index-View)
