@@ -17,19 +17,23 @@ Start creating a new class by selecting the Class Creation View on the Admin Das
 ![Select Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917471573580083290/unknown.png) 
 
 First, the admin must fill out the class name and class description in the text boxes provided.
-![Class Creation Image](https://cdn.discordapp.com/attachments/831213332299907072/917457185540296764/unknown.png)
+![Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917457185540296764/unknown.png)
 
 Next, assign a teacher to a classroom by clicking the "Pick a teacher" dropdown to see a selection of teachers available. Click on a teacher's name to select them.
 ![Class Creation Teacher Dropdown](https://cdn.discordapp.com/attachments/831213332299907072/917457293120008242/unknown.png)
 
 To pick students, click on the circle checkbox next to a student's name to add them to the list.
 Each class needs a start and an end date, so fill out the two text boxes for start and end date with the following format: yyyy-mm-dd
-Finally, to pick a date to meet, enter the day of the week and the time in the following format: DayOfWeek_Time and press enter to add it to the list of dates.
-
+Next, pick a date to meet by entering the day of the week and the time in the following format: DayOfWeek_Time and press enter to add it to the list of dates.
+Finally, click the submit button to create a new class.
 
 
 ## - [Teacher Evaluation View](Teacher-Evaluation-View)
 An Inclusive Classroom Administrator is able to evaluate individual teachers assigned to a school. Start by selecting Teacher Evaluation View on the Admin Dashboard.
+![Select Teacher Evaluation View](https://cdn.discordapp.com/attachments/831213332299907072/917471450821185547/unknown.png)
+
+First, pick a teacher to be evaluated by clicking the "Pick a teacher" dropdown to see the selection of teachers and then click on the name of the teacher to be evaluated.
+![Pick Teacher Teacher Evaluation View](https://cdn.discordapp.com/attachments/831213332299907072/917465379499049010/unknown.png)
 
 
 
