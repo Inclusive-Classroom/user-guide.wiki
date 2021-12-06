@@ -92,6 +92,9 @@ An Inclusive Classroom Administrator is able to view a list of all students enro
 Once you have selected the Student Index View, you will be redirected a list of all students enrolled in your school. 
 ![Student Index View](https://cdn.discordapp.com/attachments/831213332299907072/917519000181817456/unknown.png)
 
+To view a list of classes a student is enrolled in and their corresponding overall grades, click on a student's name. 
+![Student View Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917520243243483156/unknown.png)
+
 ## - [Logout](Logout)
 When you are ready to logout of the Inclusive Classroom application, navigate to the Admin Dashboard and locate the logout button.
 
