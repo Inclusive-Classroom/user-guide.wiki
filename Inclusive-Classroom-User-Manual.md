@@ -1,3 +1,0 @@
-# Home
-
-## Table of Contents
