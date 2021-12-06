@@ -105,10 +105,11 @@ Once you click a student's name, you will be redirected to the Admin Student Vie
 To view a list of all class assignments and corresponding grades, select one of the student's classes to navigate to the Admin Class Assignments page. 
 ![Class Assignment Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917523430402842664/unknown.png)
 
-To return to the Student Index page to select a different student, simple click the back button located at the top of the screen.
+To return to the Student Index to select a different student, simply click the back button located at the top of the screen.
 ![Return to Student Index](https://cdn.discordapp.com/attachments/831213332299907072/917523822549299300/unknown.png)
 
 To return to the Administrator Dashboard, click the Return to Administrator Dashboard button located at the bottom of the screen.
+
 ![Return to Admin Dash](https://cdn.discordapp.com/attachments/831213332299907072/917524535933288448/unknown.png)
 
 ### Class Assignments
