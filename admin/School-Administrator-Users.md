@@ -16,6 +16,7 @@ An Inclusive Classroom Administrator is able to create new classes, assign a tea
 To begin creating a new class, select the Class Creation View from the Administrator Dashboard.
 
 ![Select Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917471573580083290/unknown.png) 
+
 First, the admin must fill out the class name and class description in the text boxes provided.
 
 ![Class Creation Image](https://cdn.discordapp.com/attachments/831213332299907072/917457185540296764/unknown.png)
