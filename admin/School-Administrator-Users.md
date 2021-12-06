@@ -92,14 +92,26 @@ An Inclusive Classroom Administrator is able to view a list of all students enro
 Once you have selected the Student Index View, you will be redirected a list of all students enrolled in your school. 
 ![Student Index View](https://cdn.discordapp.com/attachments/831213332299907072/917519000181817456/unknown.png)
 
+To return to the Administrator Dashboard, you can either use the back button or the Return to Administrator Dashboard button located at the top of the screen. 
+![Return to Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917521932553973780/unknown.png)
+
 ### Student View
 To view a list of classes a student is enrolled in and their corresponding overall grades, click on a student's name. 
 ![Student View Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917520243243483156/unknown.png)
 
-Once you click a student's name, you will be redirected to the Admin Student View where you will see a list of enrolled classes and overall grades. 
+Once you click a student's name, you will be redirected to the Admin Student View where you will see the selected student's name, student ID, and a list of enrolled classes and overall grades. 
 ![Student View](https://cdn.discordapp.com/attachments/831213332299907072/917520523632734248/unknown.png)
 
+To view a list of all class assignments and corresponding grades, select one of the student's classes to navigate to the Admin Class Assignments page. 
+![Class Assignment Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917523430402842664/unknown.png)
 
+To return to the Student Index page to select a different student, simple click the back button located at the top of the screen.
+![Return to Student Index](https://cdn.discordapp.com/attachments/831213332299907072/917523822549299300/unknown.png)
+
+To return to the Administrator Dashboard, click the Return to Administrator Dashboard button located at the bottom of the screen.
+![Return to Admin Dash](https://cdn.discordapp.com/attachments/831213332299907072/917524535933288448/unknown.png)
+
+### Class Assignments
 
 ## - [Logout](Logout)
 When you are ready to logout of the Inclusive Classroom application, navigate to the Admin Dashboard and locate the logout button.
