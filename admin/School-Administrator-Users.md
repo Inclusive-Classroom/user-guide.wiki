@@ -37,7 +37,7 @@ Finally, click the submit button to create a new class.
 ![Class Creation Submit Button](https://cdn.discordapp.com/attachments/831213332299907072/917563473733484544/ClassCreationViewSubmitButton.png)
 
 If you would like to return to the Administrator Dashboard, you may do so at any time using the back button or the Return to Administrator Dashboard located at the top of the page. 
-![Return to Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917563473733484544/ClassCreationViewSubmitButton.png)
+![Return to Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917564341820223488/ClassCreationViewReturnToDashboard.png)
 
 
 
