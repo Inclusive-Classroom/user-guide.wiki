@@ -16,3 +16,5 @@ If the following warning “_username and password combination not correct_” p
 
 Congrats on logging in! You should now see a Main Menu much like this:
 ![](https://cdn.discordapp.com/attachments/831213332299907072/917714633656270858/IMG_0080.PNG)
+
+Continue this tutorial or click "_Logout_" to go back to the login page.
