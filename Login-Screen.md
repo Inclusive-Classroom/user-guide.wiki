@@ -1,4 +1,5 @@
 # Logging in!
+**Author:** Greg Hubbard 
 
 Welcome to Inclusive Classroom!
 
