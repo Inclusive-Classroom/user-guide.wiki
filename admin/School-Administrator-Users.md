@@ -1,4 +1,3 @@
-**Authors:** Aubrie Davie, Sergiy Yermak
 # Welcome administrator!
 From the dashboard an Inclusive Classroom Administrator can access all other views by clicking on the view's name. Views available to the administrator are:
  - Class Creation View
@@ -12,6 +11,7 @@ From the dashboard an Inclusive Classroom Administrator can access all other vie
 
 
 ## - [Class Creation View](Class-Creation-View)
+**Author:** Sergiy Yermak
 An Inclusive Classroom Administrator is able to create new classes, assign a teacher to the new class as well as a group of students.
 Start creating a new class by selecting the Class Creation View on the Admin Dashboard.
 ![Select Class Creation View](https://cdn.discordapp.com/attachments/831213332299907072/917471573580083290/unknown.png) 
@@ -42,15 +42,24 @@ If you would like to return to the Administrator Dashboard, you may do so at any
 
 
 ## - [Teacher Evaluation View](Teacher-Evaluation-View)
+**Author:** Sergiy Yermak
 An Inclusive Classroom Administrator is able to evaluate individual teachers assigned to a school. Start by selecting Teacher Evaluation View on the Admin Dashboard.
 ![Select Teacher Evaluation View](https://cdn.discordapp.com/attachments/831213332299907072/917471450821185547/unknown.png)
 
 First, pick a teacher to be evaluated by clicking the "Pick a teacher" dropdown to see the selection of teachers and then click on the name of the teacher to be evaluated.
 ![Pick Teacher Teacher Evaluation View](https://cdn.discordapp.com/attachments/831213332299907072/917465379499049010/unknown.png)
 
+Next, fill in the evaluation in the text box provided.
+![Teacher Eval Text](https://cdn.discordapp.com/attachments/831213332299907072/917568495191998484/TeacherEvaluationViewTextBox.png)
 
+Once done! Submit the evaluation by clicking the "Submit Evaluation" button.
+![Submit Eval](https://cdn.discordapp.com/attachments/831213332299907072/917568504000045106/ClassEvaluationViewSubmit.png)
+
+If you would like to return to the Administrator Dashboard, you may do so at any time using the back button or the Return to Administrator Dashboard located at the top of the page. 
+![Return to Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917568521385431060/TeacherEvaluationReturnToDashboard.png)
 
 ## - [Teacher Index View](Teacher-Index-View)
+**Author:** Aubrie Davie
 An Inclusive Classroom Administrator is able to view a list of all teachers employed at their school using the Teacher Index View. Start by selecting Teacher Index View on the Admin Dashboard. 
 ![Teacher Index View](https://cdn.discordapp.com/attachments/831213332299907072/917467404706152478/unknown.png)
 
@@ -99,6 +108,7 @@ From this view, you may choose one of the following options:
 ![Return to Admin Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917516743486894170/unknown.png)
 
 ## - [Student Index View](Student-Index-View)
+**Author:** Aubrie Davie
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
 ![Student Index View Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917468452015448114/unknown.png)
 
@@ -128,6 +138,7 @@ To return to the Administrator Dashboard, click the Return to Administrator Dash
 ### Class Assignments
 
 ## - [Logout](Logout)
+**Author:** Aubrie Davie
 When you are ready to logout of the Inclusive Classroom application, navigate to the Admin Dashboard and locate the logout button.
 
 ![Logout](https://cdn.discordapp.com/attachments/831213332299907072/917469714979115008/unknown.png)
