@@ -30,7 +30,8 @@ yyyy-mm-dd
 
 ![Class Creation StartEnd Dates](https://cdn.discordapp.com/attachments/831213332299907072/917560731719847956/ClassCreationViewStartEndDate.png)
 
-Next, pick a date to meet by entering the day of the week and the time in the following format: DayOfWeek_Time and press ###**enter** to add it to the list of dates.
+Next, pick a date to meet by entering the day of the week and the time in the following format: DayOfWeek_Time and press ###### enter 
+to add it to the list of dates.
 
 ![Class Creation Meet Date](https://cdn.discordapp.com/attachments/831213332299907072/917560747523969074/ClassCreationViewMeetDate.png)
 Finally, click the submit button to create a new class.
