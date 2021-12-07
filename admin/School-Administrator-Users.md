@@ -25,7 +25,7 @@ Next, assign a teacher to a classroom by clicking the "Pick a teacher" dropdown 
 To pick students, click on the circle checkbox next to a student's name to add them to the list.
 ![Class Creation Student Checkbox](https://cdn.discordapp.com/attachments/831213332299907072/917559365437907004/ClassCreationViewPickStudent.png)
 
-Each class needs a start and an end date, so fill out the two text boxes for start and end date with the following format: yyyy-mm-dd
+Each class needs a start and an end date, so fill out the two text boxes for start and end date with the following format:  yyyy-mm-dd
 
 ![Class Creation StartEnd Dates](https://cdn.discordapp.com/attachments/831213332299907072/917560731719847956/ClassCreationViewStartEndDate.png)
 
