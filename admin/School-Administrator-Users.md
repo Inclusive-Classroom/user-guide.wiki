@@ -42,7 +42,7 @@ If you would like to return to the Administrator Dashboard, you may do so at any
 
 
 ## - [Teacher Evaluation View](Teacher-Evaluation-View)
-**Author:** Sergiy Yermak
+**Author:** Sergiy Yermak  
 An Inclusive Classroom Administrator is able to evaluate individual teachers assigned to a school. Start by selecting Teacher Evaluation View on the Admin Dashboard.
 ![Select Teacher Evaluation View](https://cdn.discordapp.com/attachments/831213332299907072/917471450821185547/unknown.png)
 
@@ -59,7 +59,7 @@ If you would like to return to the Administrator Dashboard, you may do so at any
 ![Return to Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917568521385431060/TeacherEvaluationReturnToDashboard.png)
 
 ## - [Teacher Index View](Teacher-Index-View)
-**Author:** Aubrie Davie
+**Author:** Aubrie Davie  
 An Inclusive Classroom Administrator is able to view a list of all teachers employed at their school using the Teacher Index View. Start by selecting Teacher Index View on the Admin Dashboard. 
 ![Teacher Index View](https://cdn.discordapp.com/attachments/831213332299907072/917467404706152478/unknown.png)
 
@@ -108,7 +108,7 @@ From this view, you may choose one of the following options:
 ![Return to Admin Dashboard](https://cdn.discordapp.com/attachments/831213332299907072/917516743486894170/unknown.png)
 
 ## - [Student Index View](Student-Index-View)
-**Author:** Aubrie Davie
+**Author:** Aubrie Davie  
 An Inclusive Classroom Administrator is able to view a list of all students enrolled at their school using the Student Index View. Start by selecting Student Index View on the Admin Dashboard. 
 ![Student Index View Navigation](https://cdn.discordapp.com/attachments/831213332299907072/917468452015448114/unknown.png)
 
@@ -138,7 +138,7 @@ To return to the Administrator Dashboard, click the Return to Administrator Dash
 ### Class Assignments
 
 ## - [Logout](Logout)
-**Author:** Aubrie Davie
+**Author:** Aubrie Davie  
 When you are ready to logout of the Inclusive Classroom application, navigate to the Admin Dashboard and locate the logout button.
 
 ![Logout](https://cdn.discordapp.com/attachments/831213332299907072/917469714979115008/unknown.png)
