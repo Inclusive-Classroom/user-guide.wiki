@@ -1,3 +1,5 @@
+**Author:** Aubrie Davie 
+
 **ESL** - English as a Second Language
 
 **Family Educational Rights and Privacy Act (FERPA)** - Federal law that protects the privacy of student education records
