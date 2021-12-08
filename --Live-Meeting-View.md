@@ -1,0 +1,8 @@
+This is the live meeting view. Here is where you'll find access to the live meetings you'll attend for your classes.<br><br>To start off, make sure you're logged in and navigate to the Meetings tab on your student dashboard!![](https://camo.githubusercontent.com/cd8923ad7929f9909b2f3d42a6e5e12ff175bfebcd5a796b41bbad57cf9a171a/68747470733a2f2f6d656469612e646973636f72646170702e6e65742f6174746163686d656e74732f3833313231333333323239393930373037322f3931383132313739353132353636393932392f53747564656e745f646173685f6d656574696e675f696e6469636174652e6a70673f77696474683d32373730266865696768743d31363132)<br><br>
+From inside the meetings tab, find a meeting that is currently live and click the Join button! ![](https://camo.githubusercontent.com/3b5e82bafbdabbd4588031b8f3f35097009f2a1aae6304d8301ff99c69cd3453/68747470733a2f2f6d656469612e646973636f72646170702e6e65742f6174746163686d656e74732f3833313231333333323239393930373037322f3931383134383630323032353633393934362f636c69636b5f6c6976655f766964656f2e706e673f77696474683d32373737266865696768743d31363131)
+<br><br>
+Now that you've opened a live meeting, you'll look for and click on the meeting link, which will be underlined and colored blue on your screen as shown below! ![](https://cdn.discordapp.com/attachments/831213332299907072/918223717216178206/MeetingLinkPic.PNG)
+<br><br>
+Once you've clicked the link, a window will open on your screen, redirecting you to the application the meeting is hosted on, such as zoom!
+<br><br>
+Now that the meeting is open, make sure to pay attention and take plenty of notes!
