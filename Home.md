@@ -12,9 +12,9 @@ So... what is the solution?
 
 This is where Inclusive Classroom comes in! **We are the solution** for this group, and _all_ students learning outside AND inside a classroom environment. Our software erases the notion of needing internet 100% of the time for education. In fact, if things are done correctly, a student can complete an entire year of class without internet! From the time they receive the computer with their classes pre-loaded, to the time they turn it in, they can still learn, watch all lectures, and complete all assignments, without any internet.
 
-In this User Guide, we aim to be as helpful as possible, so you can get started learning right away. If you are a parent or guardian, you can follow this guide with your child, and help set them up for success, so that they can start learning right away. If you are a teacher, this user guide will show you how you can prep your class to aid students easily, no matter where they are and how connected they are. If you are a school administrator, this guide will show you how you can prepare and equip teachers, and use the admin side of the software correctly so that everyone can teach and learn effectively.
+In this User Guide, we aim to be as concise and clear as possible, so you can get started learning right away. If you are a parent or guardian, you can follow this guide with your child, and help set them up for success, so that they can start learning without roadblocks. If you are a teacher, this user guide will show you how you can prep your class to aid students easily, no matter where they are and how connected they are. If you are a school administrator, this guide will show you how you can prepare and equip teachers, and use the admin side of the software correctly so that everyone can teach and learn effectively.
 
-We welcome you to Inclusive Classroom, where the possibilities are endless. Anyone can learn easily no matter where they are. Our team is ready to support you, with whatever needs you may have.
+We welcome you to Inclusive Classroom, where the possibilities are endless. Anyone can learn, no matter where they are. Our team is ready to support you, with whatever needs you may have! We welcome any feedback, and continuously build this software to make your life a better one!
 
 ## Table of Contents
 
