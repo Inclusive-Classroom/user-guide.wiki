@@ -30,3 +30,4 @@ We welcome you to Inclusive Classroom, where the possibilities are endless. Anyo
   * [Logout](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--logout)
 * [[Student Users]]
   * [Student Dashboard](https://github.com/Inclusive-Classroom/user-guide/wiki/Student-Users#student-dashboard)
+* [[Teacher Users]]
