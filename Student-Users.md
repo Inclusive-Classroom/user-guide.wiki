@@ -57,10 +57,28 @@ Finally, there is the logout button. Whenever you are done with your classwork o
 
 ![Logout Button](https://media.discordapp.net/attachments/831213332299907072/918122040358236170/student_dash_logout.png?width=2770&height=1612)
 
+## - Assignment View
+**Author:** Dalton Hanbury
+
+This is a guide to the **Assignment View**. Here is where you'll find the contents of your assignments and be able to submit answers for them!
+
+First off, make sure you're logged in, then make sure you've got your classwork tab selected on the student dashboard as shown below: ![](https://cdn.discordapp.com/attachments/831213332299907072/918233828672278598/student_dash_logout.png)
+
+Once you're viewing the classwork on your student dashboard, click on any **incomplete assignment** to navigate to the assignment and submission view! ![](https://cdn.discordapp.com/attachments/831213332299907072/918122505531686963/student_dash_assignment_indicate.jpg)
+
+Now you'll find yourself in the assignment completion and submission view. This is where you'll fill out assignments and submit them for the teacher to grade, so make sure you double check your answers!
+
+If you're ready to fill in an answer, click on any of the empty boxes shown and type in your answer to the questions! ![](https://cdn.discordapp.com/attachments/831213332299907072/918226884087676978/BaseForAssignmentFillingAnswer.png)
+
+Now that you've filled in your answers and double checked everything, you should be ready to submit. To submit, head down to the bottom of the page and tap the **Submit Assignment** button! ![](https://cdn.discordapp.com/attachments/831213332299907072/918226883873755236/BaseForAssignmentSubmitting.png)
+
+Now that you've submitted your assignment, feel free to take a break before moving on to another one and give yourself a pat on the back for a great job!
+
+
 ## - Live Meeting View
 **Author:** Dalton Hanbury
 
-This is the live meeting view. Here is where you'll find access to the live meetings you'll attend for your classes.
+This is the guide to the **Live Meeting View**. Here is where you'll find access to the live meetings you'll attend for your classes.
 
 To start off, make sure you're logged in and navigate to the Meetings tab on your student dashboard!![](https://camo.githubusercontent.com/cd8923ad7929f9909b2f3d42a6e5e12ff175bfebcd5a796b41bbad57cf9a171a/68747470733a2f2f6d656469612e646973636f72646170702e6e65742f6174746163686d656e74732f3833313231333333323239393930373037322f3931383132313739353132353636393932392f53747564656e745f646173685f6d656574696e675f696e6469636174652e6a70673f77696474683d32373730266865696768743d31363132)
 
