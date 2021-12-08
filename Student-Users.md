@@ -1,6 +1,7 @@
 # Welcome new students!
 
 **Author:** Randy Layne
+
 When you first log in to Inclusive Classroom, you will be brought to the Student Dashboard page. From here, you can see an overview of all the assignments, videos, and meetings you have. Everything you need to get your schoolwork done is just a couple clicks away!
 
 Some of the places you can visit inside of your dashboard are:
@@ -11,3 +12,23 @@ Some of the places you can visit inside of your dashboard are:
 When you first reach your Dashboard, you should see a screen like this:
 
 ![Student Dashboard](https://media.discordapp.net/attachments/831213332299907072/918121795394101288/student_dash_logout.png?width=2770&height=1612)
+
+From here, you can easily navigate from seeing an overview of your assignments to all of your video content by clicking the Meetings Tab shown here:
+
+![Meetings Tab]()
+
+And then back to Assignments Overview by pressing the Classwork Tab:
+
+![Classwork Tab]()
+
+Inside the Assignment Overview tab you can see all of the assignments that you have for all of your classes. At the top of tab is a list of your Incomplete Assignments. These are the ones you still need to get done! They are listed by due date. This means that the ones that need to get done first are listed right at the top and are easy to get to. Each item in the Incomplete Assignment list has a lot of helpful information, such as the name of the assignment, which class the assignment is for, and when the assignment is due.
+
+When you are ready to start working on an assignment, or go back to one you have already started, click anywhere in the beige rectangle surrounding that assignment's information. Go ahead and try it out, we'll wait!
+
+![Click on an Incomplete Assignment]()
+
+Listed beneath the Incomplete Assignments are the Completed Assignments. Completed assignments also list the name and class for the assignment, but instead of a due date it shows a grade on the far right.
+
+Just like with an incomplete assignment, you can click on a completed assignment item and you will be taken to an assignment overview screen.
+
+![Click on a Completed Assignment]()
