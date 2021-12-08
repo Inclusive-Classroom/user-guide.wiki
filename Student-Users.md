@@ -42,3 +42,11 @@ Let's head back over to the Meetings Tab and find out more about it. Similar to 
 Under the Live Meetings, there is a list of Upcoming Meetings. These are meetings that are not live yet, but will be later in the day. Notice how the Join button for these is a little darker and if you try to press it nothing happens.
 
 Next up we have Unwatched Videos.
+ 
+Unwatched videos are recorded content that you haven't watched yet. It contains slightly different information than live and upcoming videos. For unwatched videos you have the name of the class, how long the video is, and how long ago it was recorded. There is also a Watch button that you can press and be directed to the recorded content.
+
+For the final group of items, we have watched videos. These are recorded content you have already viewed but may be handy to go back and visit some time. Watched videos list the same information as unwatched videos, and clicking the Watch button will direct you to the recorded content.
+
+Finally, there is the logout button. Whenever you are done with your classwork or decide to take a break, pressing this button will log you out and take you back to the log in screen.
+
+![Logout Button]()
