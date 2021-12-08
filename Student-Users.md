@@ -33,7 +33,7 @@ Listed beneath the Incomplete Assignments are the Completed Assignments. Complet
 
 Just like with an incomplete assignment, you can click on a completed assignment item and you will be taken to an assignment overview screen.
 
-![Click on a Completed Assignment]()
+![Click on a Completed Assignment](https://cdn.discordapp.com/attachments/831213332299907072/918147850905456750/student_dash_completed_assignmenmt.jpg)
 
 Let's head back over to the Meetings Tab and find out more about it. 
 
