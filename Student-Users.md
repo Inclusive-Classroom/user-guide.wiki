@@ -4,6 +4,8 @@
 
 When you first log in to Inclusive Classroom, you will be brought to the Student Dashboard page. From here, you can see an overview of all the assignments, videos, and meetings you have. Everything you need to get your schoolwork done is just a couple clicks away!
 
+## [Student Dashboard](Student-Dashboard)
+
 Some of the places you can visit inside of your dashboard are:
 
 * Assignment Completion and Review
@@ -32,3 +34,11 @@ Listed beneath the Incomplete Assignments are the Completed Assignments. Complet
 Just like with an incomplete assignment, you can click on a completed assignment item and you will be taken to an assignment overview screen.
 
 ![Click on a Completed Assignment]()
+
+Let's head back over to the Meetings Tab and find out more about it. Similar to how the Classwork Tab listed out all of your assignments, the Meetings Tab lists out all of the different video meetings and recorded video content you have. These are broken up into 4 groups. The first group lists the video meetings that are happening right now. Each item here gives the class name and the the time the meeting is starting and ending. To join in with your teacher and classmates, all you need to do is click the Join button on the right hand side next to the meeting!
+
+![Join Live Meeting]()
+
+Under the Live Meetings, there is a list of Upcoming Meetings. These are meetings that are not live yet, but will be later in the day. Notice how the Join button for these is a little darker and if you try to press it nothing happens.
+
+Next up we have Unwatched Videos.
