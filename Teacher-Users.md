@@ -1,5 +1,5 @@
 # Welcome teachers!
-# Teacher Assignment Index
+## Teacher Assignment Index
 **Author:** Travis Bennett
 
 To view an assignment index for a class as a teacher, from the teacher dashboard:
@@ -15,3 +15,9 @@ Navigate to the assignment index using the assignment index button as shown abov
 ![](https://media.discordapp.net/attachments/831213332299907072/918266195260620891/teacherassignmentindex.PNG?width=979&height=520)
 
 You are now viewing the teacher assignment index.
+
+## Assignment Creation
+
+**Author: Grant Ralls**
+
+After a teacher logs in, you have the ability to press "Create Assignment". After pressing "Create Assignment", the teacher is presented with the list of classes they teach. After selecting a specific class they are presented with a form to create new questions. The assignment name and description may both be inputted with the respective input boxes. The question type, prompt, options, and correct answer can all be inputted through the text input boxes as well. A question can also be deleted with the labeled button. Once the assignment is done being created the teacher may click "Submit"
