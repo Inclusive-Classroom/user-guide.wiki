@@ -138,6 +138,7 @@ To return to the Administrator Dashboard, click the Return to Administrator Dash
 ![Return to Admin Dash](https://cdn.discordapp.com/attachments/831213332299907072/917524535933288448/unknown.png)
 
 ### Class Assignments
+Once you are redirected to the Class Assignments page from the Student View, you will see the selected student's name and student ID. You will also see a list of assignments in the select class along with the grade a student received for each assignment.
 
 ## - [Logout](Logout)
 **Author:** Aubrie Davie  
