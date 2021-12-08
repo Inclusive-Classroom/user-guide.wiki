@@ -1,10 +1,10 @@
 **Author:** Colton Hurst
 
-Welcome to the Inclusive Classroom user manual! Our goal at Inclusive Classroom is to empower students to be able to learn easily, no matter where they are. Our team truly appreciates your business, and we cannot wait to assist you on your journey towards a more inclusive learning environment.
+Welcome to the Inclusive Classroom user manual! Our goal at Inclusive Classroom is to empower students to be able to learn, no matter where they are. Our team truly appreciates your business, and we cannot wait to assist you on your journey towards a more inclusive learning environment!
 
 ## The Why
 
-Where did this idea come from? Why did a team come together with a dream to build this product? It started with the problem. Because of the COVID-19 pandemic, school systems have been forced to adapt to new teaching styles. The world moved online, and school had to follow! In the transition however, groups of people without stable, high speed internet were left behind. Our founding team member noticed that there were underprivileged, elementary school students that were left behind, unable to continue learning. School systems did not provide the resources these students needed. Assuming all students had great home internet, these groups of people were left with no options.
+Where did this idea come from? Why did a team come together with a dream to build this product? It started with _the problem_. Because of the COVID-19 pandemic, school systems have been forced to adapt to new teaching styles. The world moved online, and school had to follow! In the transition however, groups of people without stable, high speed internet were left behind. Our founding team member noticed that there were underprivileged, elementary school students that were left behind, unable to continue learning. School systems did not provide the resources these students needed. Assuming all students had great home internet, these groups of people were left with no options.
 
 To make matters worse, approximately 40% of students from low-income homes rely on limited and overcrowded public internet connections (Vogels, 2020), and their parents or guardians often are unable to help with the technical issues they may face. If the parents have issues, and turn to the teachers, the teachers may not have the expertise to solve the internet issues either. Especially in underprivileged schools, teachers are already busy doing their best to help many students at once, mitigating the amount of effort they can give a single student.
 
@@ -12,7 +12,7 @@ This is where Inclusive Classroom comes in. **We are the solution** for this gro
 
 In this User Guide, we aim to be as helpful as possible, so you can get started learning right away. If you are a parent or guardian, you can follow this guide with your child, and help set them up for success, so that they can start learning right away. If you are a teacher, this user guide will show you how you can prep your class to aid students easily, no matter where they are and how connected they are. If you are a school administrator, this guide will show you how you can prepare and equip teachers, and use the admin side of the software correctly so that everyone can teach and learn effectively.
 
-We welcome you to Inclusive Classroom, where the possibilities are endless.
+We welcome you to Inclusive Classroom, where the possibilities are endless. Anyone can learn easily no matter where they are. Our team is ready to support you, with whatever needs you may have.
 
 ## Table of Contents
 
