@@ -2,13 +2,15 @@
 
 Welcome to the Inclusive Classroom user manual! Our goal at Inclusive Classroom is to empower students to be able to learn, no matter where they are. Our team truly appreciates your business, and we cannot wait to assist you on your journey towards a more inclusive learning environment!
 
-## The Why
+### The Problem
 
 Where did this idea come from? Why did a team come together with a dream to build this product? It started with _the problem_. Because of the COVID-19 pandemic, school systems have been forced to adapt to new teaching styles. The world moved online, and school had to follow! In the transition however, groups of people without stable, high speed internet were left behind. Our founding team member noticed there were underprivileged, elementary school students that were left behind, unable to continue learning. School systems did not provide the resources these students needed. Assuming all students had great home internet, these groups of people were left with no options.
 
 To make matters worse, approximately 40% of students from low-income homes rely on limited and overcrowded public internet connections (Vogels, 2020)! Often, their parents or guardians are unable to help with the technical issues they face. If the parents have issues, and turn to the teachers, the teachers may not have the expertise to solve the internet issues either. Especially in underprivileged schools, teachers are already busy doing their best to help many students at once, mitigating the amount of effort they can give a single student.
 
 So... what is the solution?
+
+### The Solution
 
 This is where Inclusive Classroom comes in! **We are the solution** for this group, and _all_ students learning outside AND inside a classroom environment. Our software erases the notion of needing internet 100% of the time for education. In fact, if things are done correctly, a student can complete an entire year of class without internet! From the time they receive the computer with their classes pre-loaded, to the time they turn it in, they can still learn, watch all lectures, and complete all assignments, without any internet.
 
