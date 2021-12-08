@@ -1,5 +1,3 @@
-# Home
-
 **Author:** Colton Hurst
 
 Welcome to the Inclusive Classroom user manual! Our goal at Inclusive Classroom is to empower students to be able to learn easily, no matter where they are. Our team truly appreciates your business, and we cannot wait to assist you on your journey towards a more inclusive learning environment.
