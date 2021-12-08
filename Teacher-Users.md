@@ -20,4 +20,10 @@ You are now viewing the teacher assignment index.
 
 **Author: Grant Ralls**
 
-After a teacher logs in, you have the ability to press "Create Assignment". After pressing "Create Assignment", the teacher is presented with the list of classes they teach. After selecting a specific class they are presented with a form to create new questions. The assignment name and description may both be inputted with the respective input boxes. The question type, prompt, options, and correct answer can all be inputted through the text input boxes as well. A question can also be deleted with the labeled button. Once the assignment is done being created the teacher may click "Submit"
+After a teacher logs in, you have the ability to press "Create Assignment". After pressing "Create Assignment", the teacher is presented with the list of classes they teach. After selecting a specific class they are presented with a form to create new questions. The assignment name and description may both be inputted with the respective input boxes. The question type, prompt, options, and correct answer can all be inputted through the text input boxes as well. A question can also be deleted with the labeled button. Once the assignment is done being created the teacher may click "Submit".
+
+## Assignment Grading
+
+**Author: Grant Ralls**
+
+After a teacher logs in, you have the ability to press "Grade Assignment". After pressing "Grade Assignment", the teacher is presented with the list of submissions from every class and every submission. After selecting a specific submission they are presented with a form to add points. Every question, correct answer, and submitted answer can be viewed. Once the teacher has finished they can click the "submission" button to submit the grading.
