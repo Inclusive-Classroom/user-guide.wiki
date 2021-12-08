@@ -23,4 +23,8 @@ We welcome you to Inclusive Classroom, where the possibilities are endless. Anyo
 * [[Glossary]]
 * [[Login Screen]]
 * [[School Administrator Users]]
-  * [[School Administrator Users/Class Creation View]]
+  * [Class Creation View](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--class-creation-view)
+  * [Teacher Evaluation View](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--teacher-evaluation-view)
+  * [Teacher Index View](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--teacher-index-view)
+  * [Student Index View](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--student-index-view)
+  * [Logout](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--logout)
