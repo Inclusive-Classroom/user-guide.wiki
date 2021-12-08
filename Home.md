@@ -28,3 +28,5 @@ We welcome you to Inclusive Classroom, where the possibilities are endless. Anyo
   * [Teacher Index View](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--teacher-index-view)
   * [Student Index View](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--student-index-view)
   * [Logout](https://github.com/Inclusive-Classroom/user-guide/wiki/School-Administrator-Users#--logout)
+* [[Student Users]]
+  * [Student Dashboard](https://github.com/Inclusive-Classroom/user-guide/wiki/Student-Users#student-dashboard)
