@@ -21,7 +21,7 @@ From here, you can easily navigate from seeing an overview of your assignments t
 
 And then back to Assignments Overview by pressing the Classwork Tab:
 
-![Classwork Tab]()
+![Classwork Tab](https://media.discordapp.net/attachments/831213332299907072/918147452387860542/click_classwork_tab.jpg?width=2777&height=1611)
 
 Inside the Assignment Overview tab you can see all of the assignments that you have for all of your classes. At the top of tab is a list of your Incomplete Assignments. These are the ones you still need to get done! They are listed by due date. This means that the ones that need to get done first are listed right at the top and are easy to get to. Each item in the Incomplete Assignment list has a lot of helpful information, such as the name of the assignment, which class the assignment is for, and when the assignment is due.
 
