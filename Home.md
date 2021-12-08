@@ -22,3 +22,5 @@ We welcome you to Inclusive Classroom, where the possibilities are endless. Anyo
 
 * [[Glossary]]
 * [[Login Screen]]
+* [[School Administrator Users]]
+  * [[School Administrator Users/Class Creation View]]
