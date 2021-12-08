@@ -57,7 +57,7 @@ Finally, there is the logout button. Whenever you are done with your classwork o
 
 ![Logout Button](https://media.discordapp.net/attachments/831213332299907072/918122040358236170/student_dash_logout.png?width=2770&height=1612)
 
-## - [Live Meeting View](Live Meeting View)
+## - [Live Meeting View]
 **Author:** Dalton Hanbury
 
 This is the live meeting view. Here is where you'll find access to the live meetings you'll attend for your classes.
