@@ -33,3 +33,6 @@ We welcome you to Inclusive Classroom, where the possibilities are endless. Anyo
   * [Assignment View](https://github.com/Inclusive-Classroom/user-guide/wiki/Student-Users#--assignment-view)
   * [Live Meeting View](https://github.com/Inclusive-Classroom/user-guide/wiki/Student-Users#--live-meeting-view)
 * [[Teacher Users]]
+  * [Teacher Assignment Index](https://github.com/Inclusive-Classroom/user-guide/wiki/Teacher-Users#teacher-assignment-index)
+  * [Assignment Creation](https://github.com/Inclusive-Classroom/user-guide/wiki/Teacher-Users#assignment-creation)
+  * [Assignment Grading](https://github.com/Inclusive-Classroom/user-guide/wiki/Teacher-Users#assignment-grading)
