@@ -56,6 +56,6 @@ After a teacher logs in, you have the ability to press "Grade Assignment". After
 
 ![](https://media.discordapp.net/attachments/831213332299907072/918978481914777660/Adding_a_point.png?width=1267&height=636)
 
-**Submit**
+**Click Submit**
 
 ![](https://media.discordapp.net/attachments/831213332299907072/918978482153848862/Adding_a_point_-_submit.png?width=1267&height=636)
