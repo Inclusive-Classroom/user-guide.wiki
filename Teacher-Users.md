@@ -43,3 +43,19 @@ After a teacher logs in, you have the ability to press "Create Assignment". Afte
 **Author: Grant Ralls**
 
 After a teacher logs in, you have the ability to press "Grade Assignment". After pressing "Grade Assignment", the teacher is presented with the list of submissions from every class and every submission. After selecting a specific submission they are presented with a form to add points. Every question, correct answer, and submitted answer can be viewed. Once the teacher has finished they can click the "submission" button to submit the grading.
+
+**Click Grade Assignment**
+
+![](https://media.discordapp.net/attachments/831213332299907072/918978483110182973/Teacher_Dashboard_-_Grade_Assignment.png?width=1440&height=585)
+
+**Click Submission to Grade**
+
+![](https://media.discordapp.net/attachments/831213332299907072/918978482711711794/List_of_Submissions.png?width=1440&height=452)
+
+**Add Points**
+
+![](https://media.discordapp.net/attachments/831213332299907072/918978481914777660/Adding_a_point.png?width=1267&height=636)
+
+**Submit**
+
+![](https://media.discordapp.net/attachments/831213332299907072/918978482153848862/Adding_a_point_-_submit.png?width=1267&height=636)
